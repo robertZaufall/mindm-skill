@@ -62,6 +62,30 @@ uvx --from mindm mindm-mindmap get-mindmap --mode content
 uvx --from mindm mindm-export --type mermaid_html --open
 ```
 
+## Project Structure
+
+```
+mindm-skill/
+├── .gitignore
+├── AGENTS.md          # Build instructions for agents
+├── LICENSE
+├── Makefile
+├── README.md
+├── mindm/skills/      # Packaged skill bundles (generated)
+│   ├── mindm-export.skill
+│   └── mindm-mindmap.skill
+└── skills/            # Source skill definitions
+    ├── mindm-export/
+    │   ├── SKILL.md
+    │   └── references/
+    │       └── cli.md
+    └── mindm-mindmap/
+        ├── SKILL.md
+        └── references/
+            ├── cli.md
+            └── mermaid.md
+```
+
 ## Related Projects
 
 - [mindm](https://github.com/robertZaufall/mindm) - Python library for MindManager automation
